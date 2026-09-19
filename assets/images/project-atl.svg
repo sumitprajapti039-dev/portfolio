@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg-atl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="atl-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-atl)" />
+  <rect x="70" y="60" width="660" height="480" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+  <!-- Nav header -->
+  <rect x="70" y="60" width="660" height="50" rx="14" fill="#1e293b" />
+  <rect x="100" y="75" width="80" height="20" rx="4" fill="url(#atl-accent)" />
+  <rect x="220" y="80" width="60" height="10" rx="3" fill="#94a3b8" />
+  <rect x="300" y="80" width="60" height="10" rx="3" fill="#94a3b8" />
+  <rect x="380" y="80" width="60" height="10" rx="3" fill="#94a3b8" />
+  <rect x="620" y="73" width="85" height="24" rx="12" fill="url(#atl-accent)" />
+  <!-- Hero Logistics Section -->
+  <rect x="100" y="140" width="320" height="28" rx="6" fill="#ffffff" />
+  <rect x="100" y="180" width="260" height="12" rx="4" fill="#64748b" />
+  <!-- Tracking search bar -->
+  <rect x="100" y="215" width="360" height="42" rx="8" fill="#1e293b" stroke="#334155" />
+  <rect x="115" y="230" width="160" height="12" rx="3" fill="#475569" />
+  <rect x="380" y="222" width="70" height="28" rx="6" fill="url(#atl-accent)" />
+  <!-- Shipping Status Cards -->
+  <rect x="500" y="140" width="200" height="340" rx="12" fill="#1e293b" stroke="#334155" />
+  <rect x="520" y="165" width="120" height="14" rx="3" fill="#38bdf8" />
+  <rect x="520" y="195" width="160" height="8" rx="2" fill="#64748b" />
+  <circle cx="530" cy="240" r="8" fill="#10b981" />
+  <rect x="550" y="236" width="100" height="8" rx="2" fill="#e2e8f0" />
+  <line x1="530" y1="248" x2="530" y2="280" stroke="#334155" stroke-width="2" />
+  <circle cx="530" cy="288" r="8" fill="#10b981" />
+  <rect x="550" y="284" width="110" height="8" rx="2" fill="#e2e8f0" />
+  <line x1="530" y1="296" x2="530" y2="330" stroke="#334155" stroke-width="2" />
+  <circle cx="530" cy="338" r="8" fill="#38bdf8" />
+  <rect x="550" y="334" width="90" height="8" rx="2" fill="#e2e8f0" />
+</svg>

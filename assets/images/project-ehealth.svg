@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg-ehealth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e" />
+      <stop offset="100%" stop-color="#075985" />
+    </linearGradient>
+    <linearGradient id="ehealth-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-ehealth)" />
+  <!-- Dual Mobile Screens Presentation -->
+  <!-- Left Screen (Route & Tracking) -->
+  <rect x="140" y="70" width="230" height="460" rx="34" fill="#09090b" stroke="#38bdf8" stroke-width="2" />
+  <rect x="150" y="105" width="210" height="400" rx="24" fill="#18181b" />
+  <rect x="170" y="125" width="80" height="10" rx="3" fill="#38bdf8" />
+  <rect x="170" y="145" width="170" height="120" rx="12" fill="#27272a" />
+  <!-- Simulated GPS Path -->
+  <path d="M 190 230 Q 230 180 270 210 T 320 160" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="6,4" />
+  <circle cx="320" cy="160" r="6" fill="#10b981" />
+  <circle cx="190" cy="230" r="6" fill="#ef4444" />
+  <rect x="170" y="280" width="170" height="45" rx="8" fill="#27272a" />
+  <rect x="170" y="335" width="170" height="45" rx="8" fill="#27272a" />
+  <rect x="170" y="390" width="170" height="40" rx="8" fill="url(#ehealth-accent)" />
+
+  <!-- Right Screen (Driver Health Monitoring) -->
+  <rect x="430" y="70" width="230" height="460" rx="34" fill="#09090b" stroke="#334155" stroke-width="2" />
+  <rect x="440" y="105" width="210" height="400" rx="24" fill="#18181b" />
+  <rect x="460" y="125" width="110" height="10" rx="3" fill="#f43f5e" />
+  <circle cx="545" cy="210" r="55" fill="none" stroke="#27272a" stroke-width="12" />
+  <circle cx="545" cy="210" r="55" fill="none" stroke="#f43f5e" stroke-width="12" stroke-dasharray="240, 360" stroke-linecap="round" />
+  <text x="545" y="218" fill="#ffffff" font-family="'Inter', sans-serif" font-size="22" font-weight="800" text-anchor="middle">78</text>
+  <text x="545" y="235" fill="#9ca3af" font-family="'Inter', sans-serif" font-size="9" text-anchor="middle">BPM VITAL</text>
+  <rect x="460" y="290" width="170" height="45" rx="8" fill="#27272a" />
+  <rect x="460" y="345" width="170" height="45" rx="8" fill="#27272a" />
+  <rect x="460" y="400" width="170" height="40" rx="8" fill="#27272a" />
+</svg>

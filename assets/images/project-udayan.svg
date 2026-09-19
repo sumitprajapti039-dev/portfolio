@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg-udayan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accent-udayan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-udayan)" />
+  <!-- Browser Window Mockup -->
+  <rect x="60" y="50" width="680" height="500" rx="16" fill="#1e1e24" stroke="#334155" stroke-width="2" />
+  <!-- Window Header -->
+  <rect x="60" y="50" width="680" height="40" rx="16" fill="#18181b" />
+  <circle cx="85" cy="70" r="5" fill="#ef4444" />
+  <circle cx="102" cy="70" r="5" fill="#f59e0b" />
+  <circle cx="119" cy="70" r="5" fill="#10b981" />
+  <rect x="180" y="60" width="440" height="20" rx="6" fill="#27272a" />
+  <text x="400" y="74" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" text-anchor="middle">udayan-platform.microware.app</text>
+  <!-- Sidebar -->
+  <rect x="60" y="90" width="160" height="460" fill="#141418" />
+  <rect x="80" y="115" width="120" height="12" rx="4" fill="url(#accent-udayan)" />
+  <rect x="80" y="145" width="90" height="8" rx="3" fill="#3f3f46" />
+  <rect x="80" y="165" width="105" height="8" rx="3" fill="#27272a" />
+  <rect x="80" y="185" width="85" height="8" rx="3" fill="#27272a" />
+  <rect x="80" y="205" width="110" height="8" rx="3" fill="#27272a" />
+  <!-- Main Content Dashboard -->
+  <rect x="250" y="115" width="220" height="20" rx="4" fill="#ffffff" opacity="0.9" />
+  <rect x="250" y="145" width="140" height="10" rx="3" fill="#64748b" />
+  <!-- Stat Cards -->
+  <rect x="250" y="175" width="140" height="80" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1.5" />
+  <rect x="265" y="195" width="60" height="18" rx="4" fill="url(#accent-udayan)" />
+  <rect x="265" y="225" width="90" height="8" rx="3" fill="#71717a" />
+  <rect x="410" y="175" width="140" height="80" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1.5" />
+  <rect x="425" y="195" width="60" height="18" rx="4" fill="#3b82f6" />
+  <rect x="425" y="225" width="90" height="8" rx="3" fill="#71717a" />
+  <rect x="570" y="175" width="140" height="80" rx="10" fill="#18181b" stroke="#27272a" stroke-width="1.5" />
+  <rect x="585" y="195" width="60" height="18" rx="4" fill="#10b981" />
+  <rect x="585" y="225" width="90" height="8" rx="3" fill="#71717a" />
+  <!-- Table / Chart Area -->
+  <rect x="250" y="280" width="460" height="230" rx="12" fill="#18181b" stroke="#27272a" stroke-width="1.5" />
+  <rect x="275" y="305" width="180" height="12" rx="4" fill="#e2e8f0" />
+  <line x1="275" y1="340" x2="685" y2="340" stroke="#27272a" stroke-width="1" />
+  <line x1="275" y1="380" x2="685" y2="380" stroke="#27272a" stroke-width="1" />
+  <line x1="275" y1="420" x2="685" y2="420" stroke="#27272a" stroke-width="1" />
+  <line x1="275" y1="460" x2="685" y2="460" stroke="#27272a" stroke-width="1" />
+</svg>

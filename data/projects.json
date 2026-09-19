@@ -1,0 +1,146 @@
+[
+  {
+    "id": "udayan",
+    "title": "Udayan Portal & Platform",
+    "category": "Web Platform",
+    "categorySlug": "web",
+    "year": "2026",
+    "client": "Microware Computing / Udayan",
+    "location": "India",
+    "tag": "Civic & Management Platform",
+    "description": "Comprehensive web platform and client management portal, optimizing information architecture and multi-step onboarding workflows.",
+    "metrics": [
+      { "value": "+30%", "label": "Task Speed" },
+      { "value": "-25%", "label": "Drop-off Rate" }
+    ],
+    "highlights": [
+      "Designed 20+ responsive screens and interactive data entry forms",
+      "Restructured navigation hierarchy for faster information retrieval",
+      "Built modular Figma design components compliant with accessibility standards"
+    ],
+    "tools": ["Figma", "Design Systems", "Prototyping", "User Research"],
+    "watermark": "UD",
+    "image": "assets/images/project-udayan.png",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  },
+  {
+    "id": "pankhudi",
+    "title": "Pankhudi / WCD Administrative Dashboard",
+    "category": "Web Dashboard",
+    "categorySlug": "web",
+    "year": "2026",
+    "client": "Microware Computing / Ministry of WCD",
+    "location": "India",
+    "tag": "Governance & Analytics Dashboard",
+    "description": "Comprehensive administrative and monitoring dashboard designed for the Ministry of Women & Child Development (POSHAN 2.0), tracking 6,250+ beneficiaries, institutional coverage, and real-time project delivery.",
+    "metrics": [
+      { "value": "6,250+", "label": "Beneficiaries Tracked" },
+      { "value": "98%", "label": "Delivery Rate" }
+    ],
+    "highlights": [
+      "Engineered multi-level data visualization with institution coverage charts and delivery tracking",
+      "Structured state and district filtration workflows for rapid operational insights across Anganwadis",
+      "Designed clean, accessible data tables for equipment requisition, service activities, and approval requests"
+    ],
+    "tools": ["Figma", "Data Visualization", "Dashboard UX", "Design Systems"],
+    "watermark": "PK",
+    "image": "assets/images/project-pankhudi.png",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  },
+  {
+    "id": "atl-japan",
+    "title": "ATL Japan Logistics & Commerce",
+    "category": "Web Platform",
+    "categorySlug": "web",
+    "year": "2026",
+    "client": "Microware Computing / ATL Japan",
+    "location": "Japan / Global",
+    "tag": "Logistics & Global Commerce",
+    "description": "Cross-border logistics and commerce interface engineered for bilingual content, order tracking, and clear operational data displays.",
+    "metrics": [
+      { "value": "-35%", "label": "Support Inquiries" },
+      { "value": "+28%", "label": "Conversion Rate" }
+    ],
+    "highlights": [
+      "Streamlined cross-border checkout and real-time shipment status dashboards",
+      "Applied bilingual typography spacing rules and responsive grids",
+      "Collaborated with developers for precise UI component implementation"
+    ],
+    "tools": ["Figma", "Responsive Systems", "Localization UX", "Photoshop"],
+    "watermark": "ATL",
+    "image": "assets/images/project-atl.svg",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  },
+  {
+    "id": "midwifery",
+    "title": "Midwifery Healthcare Suite",
+    "category": "Web Platform",
+    "categorySlug": "web",
+    "year": "2026",
+    "client": "Microware Computing / Midwifery",
+    "location": "India",
+    "tag": "Healthcare & Clinical Records",
+    "description": "High-contrast, accessible digital healthcare portal facilitating patient record keeping, visit logs, and maternal care tracking.",
+    "metrics": [
+      { "value": "100%", "label": "Usability Score" },
+      { "value": "WCAG AA", "label": "Accessibility" }
+    ],
+    "highlights": [
+      "Simplified medical record data entry through progressive disclosure and guided flows",
+      "Ensured high visual contrast, clean typography, and tactile tap targets",
+      "Conducted usability testing iterations with clinical end-users"
+    ],
+    "tools": ["Figma", "Usability Testing", "WCAG Accessibility", "Wireframing"],
+    "watermark": "MW",
+    "image": "assets/images/project-midwifery.svg",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  },
+  {
+    "id": "ehealth-trucking",
+    "title": "E-Health & Fleet Mobile App",
+    "category": "Mobile App",
+    "categorySlug": "mobile",
+    "year": "2026",
+    "client": "Microware Computing",
+    "location": "India",
+    "tag": "Fleet Logistics & Health Tracker",
+    "description": "Driver wellness monitoring, route status tracking, and dispatch communication mobile app optimized for on-the-go touch interactions.",
+    "metrics": [
+      { "value": "+22%", "label": "Driver Adoption" },
+      { "value": "0", "label": "Critical UI Bugs" }
+    ],
+    "highlights": [
+      "Optimized single-hand navigation and glanceable UI status indicators",
+      "Crafted rapid offline-first UI error states and recovery screens",
+      "Designed clickable mobile prototypes in Figma for stakeholder approvals"
+    ],
+    "tools": ["Figma", "Mobile UX", "Micro-Interactions", "Rapid Prototyping"],
+    "watermark": "EH",
+    "image": "assets/images/project-ehealth.svg",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  },
+  {
+    "id": "muki-design-system",
+    "title": "MUKI Tech UI Component System",
+    "category": "Design System",
+    "categorySlug": "system",
+    "year": "2025",
+    "client": "MUKI Technologies Pvt. Ltd.",
+    "location": "India",
+    "tag": "Design Systems & Token Architecture",
+    "description": "Comprehensive design system containing 50+ modular components, typography scale tokens, and 25+ custom vector icons.",
+    "metrics": [
+      { "value": "50+", "label": "Figma Components" },
+      { "value": "25+", "label": "Custom Vector Icons" }
+    ],
+    "highlights": [
+      "Organized reusable UI components with interactive variant states in Figma",
+      "Created custom iconography and marketing banners in Adobe Photoshop",
+      "Accelerated developer handoff time by over 30% across 5+ internal products"
+    ],
+    "tools": ["Figma", "Adobe Photoshop", "FigJam", "Affinity Designer"],
+    "watermark": "MK",
+    "image": "assets/images/project-muki.svg",
+    "demoUrl": "http://behance.net/sumitprajapti"
+  }
+]

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg-muki" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#27272a" />
+    </linearGradient>
+    <linearGradient id="muki-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-muki)" />
+  <!-- Figma Canvas Grid Background -->
+  <g stroke="#3f3f46" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="0" y1="500" x2="800" y2="500" />
+    <line x1="100" y1="0" x2="100" y2="600" />
+    <line x1="200" y1="0" x2="200" y2="600" />
+    <line x1="300" y1="0" x2="300" y2="600" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="500" y1="0" x2="500" y2="600" />
+    <line x1="600" y1="0" x2="600" y2="600" />
+    <line x1="700" y1="0" x2="700" y2="600" />
+  </g>
+  <!-- Component Card 1: Color Tokens -->
+  <rect x="70" y="60" width="310" height="210" rx="14" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <text x="95" y="95" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">Design Tokens / Palette</text>
+  <circle cx="115" cy="140" r="22" fill="#f59e0b" />
+  <circle cx="175" cy="140" r="22" fill="#3b82f6" />
+  <circle cx="235" cy="140" r="22" fill="#10b981" />
+  <circle cx="295" cy="140" r="22" fill="#a855f7" />
+  <circle cx="355" cy="140" r="22" fill="#ef4444" />
+  <rect x="95" y="190" width="120" height="8" rx="2" fill="#71717a" />
+  <rect x="95" y="210" width="180" height="6" rx="2" fill="#52525b" />
+  <rect x="95" y="225" width="140" height="6" rx="2" fill="#52525b" />
+
+  <!-- Component Card 2: Interactive Buttons -->
+  <rect x="420" y="60" width="310" height="210" rx="14" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <text x="445" y="95" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">UI Component Library</text>
+  <!-- Button Primary -->
+  <rect x="445" y="125" width="120" height="38" rx="19" fill="url(#muki-grad)" />
+  <rect x="475" y="140" width="60" height="8" rx="2" fill="#ffffff" />
+  <!-- Button Secondary -->
+  <rect x="580" y="125" width="120" height="38" rx="19" fill="#18181b" stroke="#52525b" stroke-width="1" />
+  <rect x="610" y="140" width="60" height="8" rx="2" fill="#a1a1aa" />
+  <!-- Badges -->
+  <rect x="445" y="185" width="70" height="22" rx="11" fill="rgba(168, 85, 247, 0.2)" stroke="#a855f7" stroke-width="1" />
+  <rect x="525" y="185" width="70" height="22" rx="11" fill="rgba(59, 130, 246, 0.2)" stroke="#3b82f6" stroke-width="1" />
+  <rect x="605" y="185" width="70" height="22" rx="11" fill="rgba(16, 185, 129, 0.2)" stroke="#10b981" stroke-width="1" />
+
+  <!-- Component Card 3: Custom Vector Icons Grid (25+ Icons) -->
+  <rect x="70" y="310" width="660" height="230" rx="14" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <text x="95" y="345" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">Iconography System (25+ Custom Vector Assets)</text>
+  <!-- Icons matrix -->
+  <rect x="95" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <circle cx="130" cy="405" r="14" fill="none" stroke="#f59e0b" stroke-width="2" />
+  <rect x="180" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <polygon points="215,392 230,418 200,418" fill="none" stroke="#3b82f6" stroke-width="2" />
+  <rect x="265" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <rect x="285" y="392" width="30" height="26" rx="4" fill="none" stroke="#10b981" stroke-width="2" />
+  <rect x="350" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <path d="M 370 415 L 385 395 L 400 415 Z" fill="none" stroke="#a855f7" stroke-width="2" />
+  <rect x="435" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <line x1="455" y1="405" x2="485" y2="405" stroke="#ec4899" stroke-width="2" />
+  <line x1="470" y1="390" x2="470" y2="420" stroke="#ec4899" stroke-width="2" />
+  <rect x="520" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <path d="M 545 405 A 10 10 0 1 0 565 405 A 10 10 0 1 0 545 405" fill="none" stroke="#38bdf8" stroke-width="2" />
+  <rect x="605" y="375" width="70" height="60" rx="8" fill="#18181b" stroke="#27272a" />
+  <polygon points="640,392 652,418 628,418" fill="none" stroke="#f43f5e" stroke-width="2" />
+</svg>
