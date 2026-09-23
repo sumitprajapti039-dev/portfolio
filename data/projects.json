@@ -49,14 +49,14 @@
   },
   {
     "id": "atl-japan",
-    "title": "ATL Japan Logistics & Commerce",
+    "title": "ATL Japan - Vehicle Logistics Solutions",
     "category": "Web Platform",
     "categorySlug": "web",
     "year": "2026",
     "client": "Microware Computing / ATL Japan",
     "location": "Japan / Global",
-    "tag": "Logistics & Global Commerce",
-    "description": "Cross-border logistics and commerce interface engineered for bilingual content, order tracking, and clear operational data displays.",
+    "tag": "Vehicle Logistics & Global Tracking",
+    "description": "Cross-border vehicle logistics and shipment management platform engineered for global vehicle tracking, fleet monitoring, and seamless cross-border delivery operations.",
     "metrics": [
       { "value": "-35%", "label": "Support Inquiries" },
       { "value": "+28%", "label": "Conversion Rate" }
@@ -68,79 +68,79 @@
     ],
     "tools": ["Figma", "Responsive Systems", "Localization UX", "Photoshop"],
     "watermark": "ATL",
-    "image": "assets/images/project-atl.svg",
+    "image": "assets/images/project-atl.png",
     "demoUrl": "http://behance.net/sumitprajapti"
   },
   {
     "id": "midwifery",
-    "title": "Midwifery Healthcare Suite",
+    "title": "Midwifery Clinical Mentorship Platform",
     "category": "Web Platform",
     "categorySlug": "web",
     "year": "2026",
     "client": "Microware Computing / Midwifery",
     "location": "India",
-    "tag": "Healthcare & Clinical Records",
-    "description": "High-contrast, accessible digital healthcare portal facilitating patient record keeping, visit logs, and maternal care tracking.",
+    "tag": "Maternal Healthcare & Mentorship",
+    "description": "Clinical mentorship and competency tracking portal for maternal healthcare, facilitating mentor-mentee visits across district hospitals and monitoring 1,260+ clinical assessments.",
     "metrics": [
-      { "value": "100%", "label": "Usability Score" },
-      { "value": "WCAG AA", "label": "Accessibility" }
+      { "value": "1,260+", "label": "Competency Assessments" },
+      { "value": "92%", "label": "Facility Performance" }
     ],
     "highlights": [
-      "Simplified medical record data entry through progressive disclosure and guided flows",
-      "Ensured high visual contrast, clean typography, and tactile tap targets",
-      "Conducted usability testing iterations with clinical end-users"
+      "Designed clinical competency tracking across Antenatal, Postnatal, Newborn, and Normal Birth domains",
+      "Streamlined mentorship visit scheduling and facility performance monitoring across district hospitals",
+      "Built clean, accessible healthcare dashboards with quick administrative action flows"
     ],
-    "tools": ["Figma", "Usability Testing", "WCAG Accessibility", "Wireframing"],
+    "tools": ["Figma", "Healthcare UX", "Usability Testing", "Dashboard Design"],
     "watermark": "MW",
-    "image": "assets/images/project-midwifery.svg",
+    "image": "assets/images/project-midwifery.png",
     "demoUrl": "http://behance.net/sumitprajapti"
   },
   {
     "id": "ehealth-trucking",
-    "title": "E-Health & Fleet Mobile App",
+    "title": "E-Health Adolescent Wellness App",
     "category": "Mobile App",
     "categorySlug": "mobile",
     "year": "2026",
-    "client": "Microware Computing",
+    "client": "Microware Computing / E-Health",
     "location": "India",
-    "tag": "Fleet Logistics & Health Tracker",
-    "description": "Driver wellness monitoring, route status tracking, and dispatch communication mobile app optimized for on-the-go touch interactions.",
+    "tag": "Digital Health & Youth Wellness",
+    "description": "Mobile health education and confidential consultation application featuring guided learning modules, progress tracking, mental wellness, and local healthcare discovery.",
     "metrics": [
-      { "value": "+22%", "label": "Driver Adoption" },
-      { "value": "0", "label": "Critical UI Bugs" }
+      { "value": "4+ Modules", "label": "Interactive Learning" },
+      { "value": "75%", "label": "Module Completion" }
     ],
     "highlights": [
-      "Optimized single-hand navigation and glanceable UI status indicators",
-      "Crafted rapid offline-first UI error states and recovery screens",
-      "Designed clickable mobile prototypes in Figma for stakeholder approvals"
+      "Designed confidential 'Ask', 'Learn', 'Check', and 'Get Help' quick action workflows for young users",
+      "Created engaging learning progress trackers across Mental Health, Chronic Conditions, and Lifestyle topics",
+      "Crafted responsive mobile screen architectures with friendly visual hierarchy and warm pastel palettes"
     ],
-    "tools": ["Figma", "Mobile UX", "Micro-Interactions", "Rapid Prototyping"],
+    "tools": ["Figma", "Mobile UI", "User Flows", "Prototyping"],
     "watermark": "EH",
-    "image": "assets/images/project-ehealth.svg",
+    "image": "assets/images/project-ehealth.png",
     "demoUrl": "http://behance.net/sumitprajapti"
   },
   {
     "id": "muki-design-system",
-    "title": "MUKI Tech UI Component System",
+    "title": "MUKI Design System & Token Architecture",
     "category": "Design System",
     "categorySlug": "system",
     "year": "2025",
     "client": "MUKI Technologies Pvt. Ltd.",
     "location": "India",
-    "tag": "Design Systems & Token Architecture",
-    "description": "Comprehensive design system containing 50+ modular components, typography scale tokens, and 25+ custom vector icons.",
+    "tag": "Design Tokens & Color Architecture",
+    "description": "Systematic UI token and design system architecture featuring 80+ light and dark color shade tokens with WCAG accessibility contrast pairings, modular components, and vector assets.",
     "metrics": [
-      { "value": "50+", "label": "Figma Components" },
-      { "value": "25+", "label": "Custom Vector Icons" }
+      { "value": "80+ Tokens", "label": "Color Ramp Steps" },
+      { "value": "50+", "label": "Figma Components" }
     ],
     "highlights": [
-      "Organized reusable UI components with interactive variant states in Figma",
-      "Created custom iconography and marketing banners in Adobe Photoshop",
-      "Accelerated developer handoff time by over 30% across 5+ internal products"
+      "Engineered 8 systematic color ramps (Red, Blue, Orange, Purple, Yellow, Pink, Green, Greyscale) with 10-100 tone steps",
+      "Built bidirectional Light/Dark accessibility contrast markers ensuring compliant UI readability",
+      "Organized 50+ reusable Figma components and accelerated developer handoff time by over 30%"
     ],
-    "tools": ["Figma", "Adobe Photoshop", "FigJam", "Affinity Designer"],
+    "tools": ["Figma", "Design Tokens", "Color Systems", "Adobe Photoshop"],
     "watermark": "MK",
-    "image": "assets/images/project-muki.svg",
+    "image": "assets/images/project-muki.png",
     "demoUrl": "http://behance.net/sumitprajapti"
   }
 ]
